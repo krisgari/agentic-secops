@@ -10,7 +10,7 @@ def initialize_vector_db():
     
     embeddings = GoogleGenerativeAIEmbeddings(
         model="models/text-embedding-004", 
-        project="agentic-interview-prep-493006"
+        project="xxxxxxx"
     )
 
     try:

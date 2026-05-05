@@ -1,0 +1,5 @@
+langchain-pinecone
+pinecone-client
+python-dotenv
+fastmcp
+google-adk

@@ -10,7 +10,7 @@ load_dotenv()
 mcp = FastMCP("GCP_IAM_Agent")
 
 # Hardcoded the fallback project to your hackathon project
-PROJECT_ID = os.getenv("GCP_PROJECT_ID", "agentic-interview-prep-493006")
+PROJECT_ID = os.getenv("GCP_PROJECT_ID", "XXXXXXXX")
 PROJECT_PATH = f"projects/{PROJECT_ID}"
 
 # Initialize the Google Cloud Client

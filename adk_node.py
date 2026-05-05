@@ -2,7 +2,7 @@ import os
 import pathlib
 
 # Ensure Vertex is resolving successfully
-os.environ["GOOGLE_CLOUD_PROJECT"] = "agentic-interview-prep-493006"
+os.environ["GOOGLE_CLOUD_PROJECT"] = "XXXXXX"
 os.environ["GOOGLE_CLOUD_LOCATION"] = "us-central1"
 
 from google.adk import Agent
